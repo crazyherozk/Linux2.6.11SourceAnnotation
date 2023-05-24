@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <Group
+      location = "group:../../lib"
+      name = "lib">
+      <FileRef
+         location = "group:bust_spinlocks.c">
+      </FileRef>
+      <FileRef
+         location = "group:rbtree.c">
+      </FileRef>
+      <FileRef
+         location = "group:crc-ccitt.c">
+      </FileRef>
+      <Group
+         location = "group:zlib_deflate"
+         name = "zlib_deflate">
+         <FileRef
+            location = "group:deflate.c">
+         </FileRef>
+         <FileRef
+            location = "group:deftree.c">
+         </FileRef>
+         <FileRef
+            location = "group:defutil.h">
+         </FileRef>
+         <FileRef
+            location = "group:deflate_syms.c">
+         </FileRef>
+      </Group>
+      <FileRef
+         location = "group:dec_and_lock.c">
+      </FileRef>
+      <FileRef
+         location = "group:inflate.c">
+      </FileRef>
+      <FileRef
+         location = "group:kernel_lock.c">
+      </FileRef>
+      <FileRef
+         location = "group:CMakeLists.txt">
+      </FileRef>
+      <FileRef
+         location = "group:gen_crc32table.c">
+      </FileRef>
+      <FileRef
+         location = "group:ctype.c">
+      </FileRef>
+      <FileRef
+         location = "group:idr.c">
+      </FileRef>
+      <FileRef
+         location = "group:bitmap.c">
+      </FileRef>
+      <FileRef
+         location = "group:libcrc32c.c">
+      </FileRef>
+      <FileRef
+         location = "group:extable.c">
+      </FileRef>
+      <FileRef
+         location = "group:errno.c">
+      </FileRef>
+      <FileRef
+         location = "group:vsprintf.c">
+      </FileRef>
+      <FileRef
+         location = "group:string.c">
+      </FileRef>
+      <FileRef
+         location = "group:int_sqrt.c">
+      </FileRef>
+      <FileRef
+         location = "group:div64.c">
+      </FileRef>
+      <FileRef
+         location = "group:crc32.c">
+      </FileRef>
+      <FileRef
+         location = "group:kobject.c">
+      </FileRef>
+      <FileRef
+         location = "group:kobject_uevent.c">
+      </FileRef>
+      <FileRef
+         location = "group:prio_tree.c">
+      </FileRef>
+      <FileRef
+         location = "group:find_next_bit.c">
+      </FileRef>
+      <FileRef
+         location = "group:crc32defs.h">
+      </FileRef>
+      <FileRef
+         location = "group:rwsem-spinlock.c">
+      </FileRef>
+      <FileRef
+         location = "group:cmdline.c">
+      </FileRef>
+      <Group
+         location = "group:zlib_inflate"
+         name = "zlib_inflate">
+         <FileRef
+            location = "group:inftrees.h">
+         </FileRef>
+         <FileRef
+            location = "group:inflate.c">
+         </FileRef>
+         <FileRef
+            location = "group:inflate_sync.c">
+         </FileRef>
+         <FileRef
+            location = "group:infutil.c">
+         </FileRef>
+         <FileRef
+            location = "group:infcodes.h">
+         </FileRef>
+         <FileRef
+            location = "group:infblock.c">
+         </FileRef>
+         <FileRef
+            location = "group:inflate_syms.c">
+         </FileRef>
+         <FileRef
+            location = "group:inffast.h">
+         </FileRef>
+         <FileRef
+            location = "group:inftrees.c">
+         </FileRef>
+         <FileRef
+            location = "group:infblock.h">
+         </FileRef>
+         <FileRef
+            location = "group:infcodes.c">
+         </FileRef>
+         <FileRef
+            location = "group:infutil.h">
+         </FileRef>
+         <FileRef
+            location = "group:inffast.c">
+         </FileRef>
+      </Group>
+      <FileRef
+         location = "group:radix-tree.c">
+      </FileRef>
+      <FileRef
+         location = "group:parser.c">
+      </FileRef>
+      <FileRef
+         location = "group:dump_stack.c">
+      </FileRef>
+      <FileRef
+         location = "group:rwsem.c">
+      </FileRef>
+      <FileRef
+         location = "group:iomap.c">
+      </FileRef>
+      <FileRef
+         location = "group:kref.c">
+      </FileRef>
+      <Group
+         location = "group:reed_solomon"
+         name = "reed_solomon">
+         <FileRef
+            location = "group:encode_rs.c">
+         </FileRef>
+         <FileRef
+            location = "group:decode_rs.c">
+         </FileRef>
+         <FileRef
+            location = "group:reed_solomon.c">
+         </FileRef>
+      </Group>
+   </Group>
+   <FileRef
+      location = "self:">
+   </FileRef>
+</Workspace>
